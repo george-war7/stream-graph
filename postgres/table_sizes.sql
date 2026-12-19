@@ -11,3 +11,4 @@ FROM pg_stat_activity WHERE state = 'active';
 SELECT sum(blks_hit) / nullif(sum(blks_hit + blks_read), 0) AS ratio FROM pg_stat_database;
 -- rev 12 (2026-12-15): polish notes (check=54ms, ref=51b0)
 -- rev 13 (2026-12-17): update formatting (check=159ms, ref=29ef)
+-- rev 14 (2026-12-19): adjust edge case (check=79ms, ref=2e9b)
